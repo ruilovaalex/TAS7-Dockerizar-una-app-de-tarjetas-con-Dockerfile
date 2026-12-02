@@ -1,0 +1,23 @@
+# Dependencias (se instalan dentro del contenedor)
+node_modules
+
+# Compilaciones previas
+dist
+dist-ssr
+
+# Variables de entorno locales (la URL llega como argumento de construcción)
+.env
+.env.*
+!.env.example
+
+# Archivos que no hacen falta en la imagen
+.git
+.gitignore
+.vscode
+.idea
+*.log
+Dockerfile
+docker-compose.yml
+README.md
+informe.md
+capturas

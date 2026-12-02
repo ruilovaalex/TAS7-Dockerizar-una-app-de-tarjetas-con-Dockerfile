@@ -1,0 +1,2 @@
+﻿NAME            IMAGE               COMMAND                  SERVICE   CREATED         STATUS                  PORTS
+pokedex-react   pokedex-react:1.0   "/docker-entrypoint.…"   pokedex   2 seconds ago   Up Less than a second   0.0.0.0:8080->80/tcp, [::]:8080->80/tcp

@@ -1,0 +1,10 @@
+> docker compose down
+ Container pokedex-react Stopping
+ Container pokedex-react Stopped
+ Container pokedex-react Removing
+ Container pokedex-react Removed
+ Network pokedex-react_default Removing
+ Network pokedex-react_default Removed
+
+> docker compose ps
+NAME      IMAGE     COMMAND   SERVICE   CREATED   STATUS    PORTS
